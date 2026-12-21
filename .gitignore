@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Go build output and test artifacts
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local databases and temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.swp
+*.swo
+
+# IDE metadata
+.idea/

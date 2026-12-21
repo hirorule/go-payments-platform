@@ -1,0 +1,9 @@
+{
+  "[sql]": {
+    "editor.defaultFormatter": "renesaarsoo.sql-formatter-vsc",
+    "editor.formatOnSave": false
+  },
+  "SQL-Formatter-VSCode.dialect": "postgresql",
+  "SQL-Formatter-VSCode.indentStyle": "standard",
+  "SQL-Formatter-VSCode.keywordCase": "upper"
+}
